@@ -1,10 +1,10 @@
 2026-01-14
+
 The script in this file allow the user to go from a coloured image of an electrohydrodynamic contact image (SLIM analysis) to thickness by the use of calibration files. The output of thickness can be retrieved in 2D or 3D, as the user prefers. 
 
 
 
 **Main files**
-
 thickness2D.m
 
 &nbsp;	Determines film thickness along a single image row using a selected anchor thickness.
@@ -40,4 +40,5 @@ Calibration files
 \- Very noisy images may require preprocessing.
 
 \- The code is experimental and mainly a functional tool (For calibration in 3D space is not chosen for the sake of simplicity). Feedback is much appreciated (jort.vanwij@gmail.com).
+
 
