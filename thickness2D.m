@@ -144,7 +144,7 @@ title('Film thickness line of image');
 set(gca,'YDir','reverse'); 
 axis([1 numPixels min(leftThickness)-10 maxThickness])
 
-% Legend (unchanged)
+% Legend 
 legHandles = [];
 legText = {};
 
@@ -169,3 +169,4 @@ elapsedTime = toc;
 fprintf('thickness2D finished in %.2f seconds (%.2f minutes)\n', ...
         elapsedTime, elapsedTime/60);
 end
+
